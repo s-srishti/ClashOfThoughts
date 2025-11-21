@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy
+werkzeug
+gtts
+ollama
+python-multipart
+openai-whisper
